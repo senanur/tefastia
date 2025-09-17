@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="habu">#EEF0F4</color>
+
+
+    <color name="biru1">#154D71</color>
+    <color name="biru2">#1C6EA4</color>
+    <color name="biru3">#33A1E0</color>
+    <color name="biru3a">#CC33A1E0</color>
+    <color name="biru3b">#B333A1E0</color>
+    <color name="biru3c">#3233A1E0</color>
+
+    <color name="koneng">#FFF9AF</color>
+
+    <color name="oyen">#FE724D</color>
+    <color name="oyen1a">#65FE724D</color>
+
+</resources>
